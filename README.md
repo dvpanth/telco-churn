@@ -5,7 +5,7 @@ This telecommunications company provides services such as internet and phone ser
 - Customer acquisition costs: replacing the lost customers with new ones may require expensive marketing expenditure
 - Customer retention: providing extra, targeted support to customers likely to churn could prevent them from leaving.
 
-The scope of this project is to develop a machine learning classification model capable of identifying customers with a high risk of churning, so that the company can direct retention efforts towards the customers most likely to leave. Model performance is evaluated with metrics that account for both missed churners and unnecessary retention efforts, with the ultimate goal of supporting a more cost-effective retention strategy.
+The scope of this project is to develop a machine learning classification model capable of identifying customers with a high risk of churning, so that the company can direct retention efforts towards the customers most likely to leave. Model performance is evaluated with metrics that account for both missed churners and unnecessary retention efforts, with the main goal of supporting a more cost-effective retention strategy.
 
 ## Dataset
 [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) (IBM sample data): 7,043 customers, 19 features (demographics, account details, subscribed services), and a binary `Churn` target. About 26.5% of customers churned.
@@ -49,13 +49,4 @@ All work is in [`churn.ipynb`](churn.ipynb). A 20% test set is held out before a
 - **Fibre-optic internet**: these customers have the highest bills and the highest churn.
 - **Payment and support**: electronic-check payment and having no online security or tech support are linked to higher churn.
 
-These are associations, not causal effects. A retention lever should be confirmed with an A/B test before it is rolled out.
-
-## Running the notebook
-Requires Python 3 with:
-
-```
-pip install pandas numpy scipy scikit-learn xgboost shap matplotlib seaborn jupyter
-```
-
-Then open `churn.ipynb` and run all cells. It takes about a minute.
+Emphasis on correlation, not causation!
